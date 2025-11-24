@@ -1,0 +1,4 @@
+
+python-decouple
+google-cloud-build
+google-cloud-storage   
